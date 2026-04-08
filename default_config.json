@@ -1,0 +1,15 @@
+{
+  "runs": 3,
+  "population_size": 60,
+  "num_parents": 20,
+  "num_mutation_individuals": 10,
+  "mutation_bits_per_individual": 1,
+  "elimination_count": null,
+  "elimination_rate": 0.5,
+  "bits_per_variable": 16,
+  "generations": 100,
+  "seed": 42,
+  "output_path": "ga_results.txt",
+  "write_csv_log": true,
+  "csv_path": "ga_history.csv"
+}
